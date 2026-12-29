@@ -11,8 +11,6 @@ markdown library and no HTML preview.
 - pnpm (`pnpm-lock.yaml`). `pnpm dev`, `pnpm build` (runs `tsc` then
   `vite build`), `pnpm lint` (Biome check). No test framework.
 - `pnpm generate:og` regenerates `public/og-image.png`.
-- `astro.config.mjs` and the Next.js entries in `.gitignore` are leftovers;
-  Astro and Next are not dependencies.
 
 ## Editor invariants
 - The `markdown` string is the source of truth. The grid state is re-derived

@@ -58,6 +58,7 @@ async function generateOGImage() {
 				{/* Card */}
 				<div
 					style={{
+						position: "relative",
 						display: "flex",
 						flexDirection: "column",
 						alignItems: "center",
@@ -74,6 +75,7 @@ async function generateOGImage() {
 							display: "flex",
 							alignItems: "center",
 							justifyContent: "center",
+							boxSizing: "border-box",
 							width: "80px",
 							height: "80px",
 							backgroundColor: "#1a1a1a",

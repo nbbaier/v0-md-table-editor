@@ -13,7 +13,7 @@
 	"dependencies": {
 		"@radix-ui/react-dropdown-menu": "^2.1.16",
 		"@radix-ui/react-slot": "^1.2.4",
-		"@vercel/og": "^0.11.1",
+		"@vercel/og": "^1.4.0",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"lucide-react": "^1.7.0",
@@ -32,7 +32,7 @@
 		"postcss": "^8.5.35",
 		"shadcn": "^4.24.1",
 		"tailwindcss": "^4.2.2",
-		"tsx": "^4.21.0",
+		"tsx": "^4.23.16",
 		"typescript": "^6.0.2",
 		"vite": "^8.4.5",
 		"vite-plugin-simple-html": "^1.1.0"
