@@ -29,12 +29,12 @@
 		"@types/react": "^19.2.14",
 		"@types/react-dom": "^19.2.3",
 		"@vitejs/plugin-react": "^6.0.1",
-		"postcss": "^8.5.8",
-		"shadcn": "^4.1.1",
+		"postcss": "^8.5.35",
+		"shadcn": "^4.24.1",
 		"tailwindcss": "^4.2.2",
 		"tsx": "^4.21.0",
 		"typescript": "^6.0.2",
-		"vite": "^8.0.3",
+		"vite": "^8.4.5",
 		"vite-plugin-simple-html": "^1.1.0"
 	}
 }
