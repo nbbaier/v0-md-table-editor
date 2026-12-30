@@ -30,49 +30,49 @@ export default defineConfig({
 					{
 						tag: "meta",
 						attrs: {
-							name: "og:image",
+							property: "og:image",
 							content: metadata.ogImage,
 						},
 					},
 					{
 						tag: "meta",
 						attrs: {
-							name: "og:image:width",
+							property: "og:image:width",
 							content: "1200",
 						},
 					},
 					{
 						tag: "meta",
 						attrs: {
-							name: "og:image:height",
+							property: "og:image:height",
 							content: "630",
 						},
 					},
 					{
 						tag: "meta",
 						attrs: {
-							name: "og:title",
+							property: "og:title",
 							content: metadata.title,
 						},
 					},
 					{
 						tag: "meta",
 						attrs: {
-							name: "og:description",
+							property: "og:description",
 							content: metadata.description,
 						},
 					},
 					{
 						tag: "meta",
 						attrs: {
-							name: "og:url",
+							property: "og:url",
 							content: metadata.siteUrl,
 						},
 					},
 					{
 						tag: "meta",
 						attrs: {
-							name: "og:type",
+							property: "og:type",
 							content: "website",
 						},
 					},
@@ -80,7 +80,7 @@ export default defineConfig({
 						tag: "meta",
 						attrs: {
 							name: "twitter:card",
-							content: "summary",
+							content: "summary_large_image",
 						},
 					},
 					{
